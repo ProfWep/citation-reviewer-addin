@@ -1,0 +1,22 @@
+citation-review-addin/
+├── manifest.xml              # Add-in configuration
+├── package.json              # Dependencies and scripts
+├── webpack.config.js         # Build configuration
+├── jest.config.js            # Testing configuration
+├── .eslintrc.js              # Code quality rules
+├── README.md                 # Complete documentation
+├── src/
+│   ├── taskpane.html         # Main UI interface
+│   ├── taskpane.js           # Core functionality
+│   ├── taskpane.css          # Professional styling
+│   ├── commands.html         # Ribbon commands
+│   └── commands.js           # Command handlers
+├── tests/
+│   ├── setup.js              # Test configuration
+│   └── citation.test.js      # Unit tests
+└── assets/
+    ├── icon-16.png           # Small icon
+    ├── icon-32.png           # Medium icon
+    ├── icon-64.png           # Large icon
+    ├── icon-80.png           # Extra large icon
+    └── logo-filled.png       # App logo

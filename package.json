@@ -1,0 +1,63 @@
+{
+  "name": "citation-review-word-addin",
+  "version": "1.0.0",
+  "description": "Professional citation validation and formatting tool for Microsoft Word",
+  "main": "src/taskpane.js",
+  "scripts": {
+    "start": "webpack serve --config webpack-config.js --mode development --open",
+    "build": "webpack --config webpack-config.js --mode production",
+    "dev": "webpack --config webpack-config.js --mode development --watch",
+    "test": "jest",
+    "lint": "eslint src/**/*.js",
+    "serve": "http-server -p 3000 -c-1 --cors",
+    "validate": "echo 'Manifest validation - install Office Add-in CLI tools for full validation'"
+  },
+  "keywords": [
+    "office-add-in",
+    "word",
+    "citation",
+    "academic",
+    "research",
+    "apa",
+    "mla",
+    "chicago"
+  ],
+  "author": "Citation Review Team",
+  "license": "MIT",
+  "dependencies": {
+    "@microsoft/office-js": "^1.1.85"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@babel/preset-env": "^7.23.0",
+    "babel-loader": "^9.1.0",
+    "css-loader": "^6.8.0",
+    "electron": "^40.0.0",
+    "eslint": "^8.50.0",
+    "html-webpack-plugin": "^5.5.0",
+    "http-server": "^14.1.1",
+    "identity-obj-proxy": "^3.0.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "style-loader": "^3.3.0",
+    "webpack": "^5.88.0",
+    "webpack-cli": "^5.1.0",
+    "webpack-dev-server": "^5.2.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/citation-review/word-addin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/citation-review/word-addin/issues"
+  },
+  "homepage": "https://github.com/citation-review/word-addin#readme",
+  "engines": {
+    "node": ">=16.0.0",
+    "npm": ">=8.0.0"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "type": "commonjs"
+}
